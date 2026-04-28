@@ -16,7 +16,7 @@ pytest-cov>=4.1.0
 
 # Build tools (for publishing/development)
 build>=1.0.0
-twine>=4.0.0
+twine>=6.2.0
 
 # Documentation tools (optional)
 mkdocs>=1.5.3
